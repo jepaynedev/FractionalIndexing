@@ -14,7 +14,7 @@ public sealed class ChallengeTests
     {
         var actual = Challenge.GenerateDefaultFractionalIndices(0);
         var expected = new List<string> { };
-        Assert.AreEqual(expected, actual);
+        CollectionAssert.AreEqual(expected, actual);
     }
 
     [TestMethod]
@@ -22,7 +22,7 @@ public sealed class ChallengeTests
     {
         var actual = Challenge.GenerateDefaultFractionalIndices(3);
         var expected = new List<string> { "a0fffffV", "a1fffffV", "a2fffffV", };
-        Assert.AreEqual(expected, actual);
+        CollectionAssert.AreEqual(expected, actual);
     }
 
     [TestMethod]
@@ -95,6 +95,6 @@ public sealed class ChallengeTests
             "b00ffffV",
             "b01ffffV",
         };
-        Assert.AreEqual(expected, actual);
+        CollectionAssert.AreEqual(expected, actual);
     }
 }
